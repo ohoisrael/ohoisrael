@@ -24,8 +24,13 @@ Recently, I’ve been expanding into Python, backend systems with FastAPI, and d
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
 
 ### Currently Exploring
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![AI](https://img.shields.io/badge/Artificial_Intelligence-000000?style=flat-square)
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-102230?style=flat-square)
+
+## 🎓 Education
+**B.Sc. in Information Technology**  
+Ghana Communication Technology University, Accra, Ghana 🎓
 
 ---
 
