@@ -2,7 +2,7 @@
 
 I'm a Full-Stack Developer building modern web and mobile applications.
 
-I work mainly with React, React Native (Expo), and Next.js on the frontend, and MongoDB, MySQL, and PostgreSQL on the backend. I enjoy taking ideas from concept to production and building products that are fast, scalable, and user-focused.
+I work mainly with React, React Native (Expo), and Next.js on the frontend, and Node.js, FastAPI, MongoDB, MySQL, and PostgreSQL on the backend. I enjoy taking ideas from concept to production and building products that are fast, scalable, and user-focused.
 
 Recently, I’ve been expanding into Python, backend systems with FastAPI, and diving into AI & Machine Learning.
 
