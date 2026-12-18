@@ -43,7 +43,7 @@ Ghana Communication Technology University, Accra, Ghana 🎓
 
 ## 🌍 Portfolio
 Check out some of my work here:  
-👉 https://www.israeloho.com
+👉 https://israel-oho.vercel.app
 
 ---
 
